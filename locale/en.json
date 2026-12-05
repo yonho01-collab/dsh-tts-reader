@@ -1,0 +1,7 @@
+{
+  "meta": {
+    "title": "Read aloud (Seed TTS 3.0)",
+    "description": "Reads content aloud with Volcano Engine Seed TTS 3.0. Paste text and ask to read it; a play control appears in the tool card.",
+    "detail": "docs/DETAIL.md"
+  }
+}

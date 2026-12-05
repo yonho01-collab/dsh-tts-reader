@@ -1,0 +1,7 @@
+{
+  "meta": {
+    "title": "语音朗读（Seed TTS 3.0）",
+    "description": "用火山引擎 Seed TTS 3.0 把内容读出来。粘贴文本并让 agent 朗读，工具卡片里会出现播放按钮。",
+    "detail": "docs/DETAIL.zh.md"
+  }
+}

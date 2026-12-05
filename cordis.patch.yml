@@ -1,0 +1,3 @@
+- insert:
+    - id: tts-reader
+      name: '@local/dsh-tts-reader'

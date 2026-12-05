@@ -1,0 +1,19 @@
+<svg width="36" height="36" viewBox="0 0 36 36" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <!--
+    Read aloud (Seed TTS 3.0) plugin icon.
+    Original artwork: a speaker with two sound arcs, reading speech out loud.
+  -->
+  <path d="M9 14.5C9 13.6716 9.67157 13 10.5 13H13.2L18.1 8.9C18.9 8.25 20.1 8.82 20.1 9.86V26.14C20.1 27.18 18.9 27.75 18.1 27.1L13.2 23H10.5C9.67157 23 9 22.3284 9 21.5V14.5Z" fill="url(#ttsr_speaker)"/>
+  <path d="M23.6 13.4C25.2 14.7 26.2 16.7 26.2 18.9C26.2 21.1 25.2 23.1 23.6 24.4" stroke="url(#ttsr_wave)" stroke-width="2.2" stroke-linecap="round"/>
+  <path d="M26.6 9.6C29.1 11.7 30.7 14.7 30.7 18.9C30.7 23.1 29.1 26.1 26.6 28.2" stroke="url(#ttsr_wave)" stroke-width="2.2" stroke-linecap="round" opacity="0.55"/>
+  <defs>
+    <linearGradient id="ttsr_speaker" x1="9" y1="10" x2="21" y2="27" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#7FD1C1"/>
+      <stop offset="1" stop-color="#2E9E8F"/>
+    </linearGradient>
+    <linearGradient id="ttsr_wave" x1="23" y1="10" x2="31" y2="28" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#6FBFB2"/>
+      <stop offset="1" stop-color="#2E9E8F"/>
+    </linearGradient>
+  </defs>
+</svg>
